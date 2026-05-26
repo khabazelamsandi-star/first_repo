@@ -1,2 +1,2 @@
 # first_repo
-web disgn project
+web design project
